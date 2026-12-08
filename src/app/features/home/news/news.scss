@@ -21,7 +21,7 @@
 
 .news-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
   gap: 2rem;
 }
 
@@ -69,5 +69,28 @@
 
   &:hover {
     color: var(--uaa-dorado);
+  }
+}
+
+@media (max-width: 600px) {
+  .news-section {
+    padding: 3rem 1.25rem;
+  }
+
+  .section-title {
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+  }
+
+  .news-grid {
+    gap: 1.5rem;
+  }
+
+  .news-card {
+    padding: 1.5rem;
+
+    h3 {
+      font-size: 1.25rem;
+    }
   }
 }

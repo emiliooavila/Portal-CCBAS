@@ -69,3 +69,35 @@
     margin: 0;
   }
 }
+
+@media (max-width: 900px) {
+  .departamentos-section {
+    padding: 4rem 6%;
+  }
+
+  .departamentos-container {
+    gap: 3rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .departamentos-section {
+    padding: 3rem 1.25rem;
+  }
+
+  .depto-square {
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    min-height: 180px;
+    padding: 1.5rem;
+
+    h3 {
+      font-size: 1.4rem;
+    }
+  }
+
+  .depto-text p {
+    font-size: 1rem;
+  }
+}

@@ -1,17 +1,17 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { InfoTabs } from './info-tabs';
+import { InfoTabsComponent } from './info-tabs';
 
-describe('InfoTabs', () => {
-  let component: InfoTabs;
-  let fixture: ComponentFixture<InfoTabs>;
+describe('InfoTabsComponent', () => {
+  let component: InfoTabsComponent;
+  let fixture: ComponentFixture<InfoTabsComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [InfoTabs],
+      imports: [InfoTabsComponent],
     }).compileComponents();
 
-    fixture = TestBed.createComponent(InfoTabs);
+    fixture = TestBed.createComponent(InfoTabsComponent);
     component = fixture.componentInstance;
     await fixture.whenStable();
   });

@@ -92,28 +92,53 @@
   }
 }
 
-@media (max-width: 768px) {
-  .tabs-nav {
-    border-radius: 16px;
-    
-    button {
-      flex: 1 1 100%;
-      border-radius: 12px;
-    }
+@media (max-width: 900px) {
+  .tabs-section {
+    padding: 3.5rem 1.5rem;
   }
-  
+
   .tabs-content {
-    padding: 2rem 1.5rem;
+    padding: 2.5rem 2rem;
   }
 }
 
 @media (max-width: 768px) {
-  .tabs-nav button {
-    flex: 1 1 100%;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  .tabs-nav {
+    border-radius: 16px;
+    gap: 0.4rem;
+    padding: 0.4rem;
+
+    button {
+      flex: 1 1 100%;
+      min-width: 0;
+      border-radius: 12px;
+    }
   }
-  
+
   .tabs-content {
     padding: 2rem 1.5rem;
+    border-radius: 12px;
+
+    .tab-pane {
+      h3 {
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+      }
+
+      p {
+        font-size: 1rem;
+        text-align: left;
+      }
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .tabs-section {
+    padding: 2.5rem 1rem;
+  }
+
+  .tabs-content {
+    padding: 1.5rem 1.25rem;
   }
 }

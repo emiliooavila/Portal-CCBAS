@@ -14,7 +14,15 @@
         <p>{{ carrera.descripcion }}</p>
         
         <div class="card-actions">
-          <button class="btn-card" (click)="verDetalles(carrera)">Ver detalles</button>        </div>
+          <a
+            class="btn-card"
+            [href]="'assets/' + carrera.archivo"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ver detalles
+          </a>
+        </div>
       </article>
     }
   </div>
